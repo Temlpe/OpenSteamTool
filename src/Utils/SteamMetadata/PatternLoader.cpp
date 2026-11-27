@@ -341,7 +341,7 @@ void ReportMissingFunctions()
         list +
         "\n这些函数的 hook 将在本会话中停用。\n\n"
         "请按此反馈：\n"
-        "QQ821425543");
+        "QQ821425543，如果显示的是DepotLicenseGate函数，则可以暂时无视\n介意的话可以去入库工具的工具箱中点击清理缓存\n清理缓存后steam会变成最新版，再随便入库一个游戏即可。");
 }
 
 } // namespace PatternLoader
